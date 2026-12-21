@@ -44,7 +44,7 @@
     "release_dev": "run-s build test && npm version ${NEW_VERSION} --no-git-tag-version && npm publish"
   },
   "dependencies": {
-    "semver": "^7.7.1"
+    "semver": "^7.8.6"
   },
   "devDependencies": {
     "@chroma-core/default-embed": "workspace:^",
